@@ -1,0 +1,10 @@
+{
+  "servers": {
+    "llm-wiki-kit": {
+      "type": "stdio",
+      "command": "${workspaceFolder}/.venv/Scripts/llm-wiki-kit.exe",
+      "args": ["serve", "--root", "${workspaceFolder}/wiki"],
+      "env": { "PYTHONUTF8": "1" }
+    }
+  }
+}

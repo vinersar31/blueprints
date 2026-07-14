@@ -1,0 +1,16 @@
+# Tooling for the agent-maintained wiki in this folder (the MCP server).
+# Install into a Python 3.10+ environment (a repo-root `.venv/` is expected by
+# .vscode/mcp.json):
+#     python -m venv .venv
+#     .venv\Scripts\Activate.ps1      # Windows  (.venv/bin/activate on Unix)
+#     pip install -r wiki/requirements.txt
+#
+# llm-wiki-kit is not on PyPI; it is installed from GitHub. Pin to a specific
+# commit (…@<sha>) if you want fully reproducible installs.
+llm-wiki-kit @ git+https://github.com/iamsashank09/llm-wiki-kit.git
+
+# Optional source ingest — uncomment the one you need (replaces the line above):
+#   PDFs    -> llm-wiki-kit[pdf] @ git+https://github.com/iamsashank09/llm-wiki-kit.git
+#   URLs    -> llm-wiki-kit[web] @ git+https://github.com/iamsashank09/llm-wiki-kit.git
+#   YouTube -> llm-wiki-kit[youtube] @ git+https://github.com/iamsashank09/llm-wiki-kit.git
+#   All     -> llm-wiki-kit[all] @ git+https://github.com/iamsashank09/llm-wiki-kit.git

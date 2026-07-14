@@ -1,0 +1,3 @@
+# Drop source material to ingest here (specs, design docs, transcripts, exports).
+# This folder is IMMUTABLE — the agent reads from it but never edits it.
+# Use `wiki_ingest <path|url>` to bring a source in, then synthesize it into pages.

@@ -9,6 +9,7 @@ from real, shipped projects.
 | Blueprint | Stack | What you get |
 | --- | --- | --- |
 | [nextjs-firebase-github-pages](./nextjs-firebase-github-pages/) | Next.js · Firebase · Tailwind v4 · GitHub Pages | A Google-authenticated, Firestore-backed static app with a dark design system and one-push CI deployment |
+| [llm-wiki](./llm-wiki/) | llm-wiki-kit · MCP · Markdown · SQLite FTS | An agent-maintained, in-repo knowledge base your AI agent reads and updates over MCP, so architecture knowledge compounds instead of being re-derived |
 
 ## What is a blueprint?
 
